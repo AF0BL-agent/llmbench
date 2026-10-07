@@ -1,0 +1,36 @@
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.232435745Z","response":"","thinking":"The","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.232553335Z","response":"","thinking":" user just","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.232593125Z","response":"","thinking":" typed \"1+","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.241193482Z","response":"","thinking":"1\". This is","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.254809883Z","response":"","thinking":" a simple","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.277411253Z","response":"","thinking":" arithmetic question. The","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.28648538Z","response":"","thinking":" answer is 2","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.307128047Z","response":"","thinking":".\n\nThis is a","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.321147229Z","response":"","thinking":" very short","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.33486943Z","response":"","thinking":",","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.350781104Z","response":"","thinking":" casual","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.366927057Z","response":"","thinking":" question","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.382749031Z","response":"","thinking":". The","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.399577505Z","response":"","thinking":" response should be brief","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.414906957Z","response":"","thinking":" and direct","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.431293031Z","response":"","thinking":". No need for","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.447156224Z","response":"","thinking":" explanations","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.462994538Z","response":"","thinking":", headers","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.479890832Z","response":"","thinking":", or lengthy","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.498109317Z","response":"","thinking":" formatting","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.511456869Z","response":"","thinking":". Just answer the","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.527021502Z","response":"","thinking":" question.","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.543734345Z","response":"","thinking":"\n\nThe answer","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.559698629Z","response":"","thinking":" is 2.","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.576808173Z","response":"**2**","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.593358997Z","response":"\n\n1","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.60846531Z","response":" +","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.625103113Z","response":" 1 =","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.640797447Z","response":" 2","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.65672583Z","response":"\n\nLet","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.672444493Z","response":" me know if you","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.688167686Z","response":" have","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.70462882Z","response":" other","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.721007724Z","response":" math questions!","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.721063234Z","response":"","done":false}
+{"model":"glm-5.3-flash","created_at":"2026-10-07T15:13:36.795522906Z","response":"","done":true,"done_reason":"stop","total_duration":725818837,"prompt_eval_count":15,"prompt_eval_cached_count":0,"eval_count":84}
